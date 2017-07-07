@@ -1,6 +1,4 @@
 # Resource map API #
-
-[TOC]
 - - -
 ## Sign up ##
 
